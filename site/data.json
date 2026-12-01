@@ -2843,6 +2843,15 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25223007863",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 23,
+      "name": "Irvine Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25242489206",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5028,6 +5037,15 @@
           "distance": 2936.8798828125,
           "elevation_gain": 8.0,
           "moving_time": 1384.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "25242489206"
+          ],
+          "count": 1,
+          "distance": 2719.8701171875,
+          "elevation_gain": 8.0,
+          "moving_time": 1243.0
         }
       },
       "VirtualRide": {
@@ -5479,7 +5497,7 @@
       }
     }
   },
-  "generated_at": "2026-11-29T22:04:50.123857+00:00",
+  "generated_at": "2026-12-01T05:36:55.118820+00:00",
   "other_bucket": "OtherSports",
   "repo": "void-mckenzie/git-sweaty",
   "source": "garmin",
